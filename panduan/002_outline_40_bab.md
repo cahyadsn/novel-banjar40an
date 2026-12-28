@@ -93,7 +93,7 @@ Dokumen kerja untuk novel 700–900 halaman. Pasangan dari [000_langkah2.md](000
 - **POV:** Sutadi.
 - **Tujuan:** Sutadi mencari tahu ke mana orang-orang desa diangkut.
 - **Adegan:** (1) Meja Kurosawa dilewati daftar pengiriman "pekerja" dengan cap "Kemit". (2) Sutadi menyalin di sela dinas; 14 nama, nama yang sama dengan Daftar Terakhir. (3) Ia menemui Kiai Zainal; dua santri diambil; kiai menahan amarah. (4) Sukoco memberi peringatan: jangan menyalin lagi. (5) Di stasiun, Sutadi melihat kereta barang berisi orang-orang; Sastro kini berkumis tipis dengan seragam pengawas.
-- **Petunjuk:** ditanam — daftar romusha & nama Karsoredjo di pengiriman (dibayar Bab 10, 14).
+- **Petunjuk:** ditanam — daftar romusha & nama Karsoredjo di pengiriman (dibayar Bab 10, 14); Sastro kini pengawas berdaftar (dibayar Bab 12, 38); Kiai Zainal didatangi perwira yang mencari "buku lama" (dibayar Bab 13).
 - **Hook:** Di bawah kolom terakhir tertulis tangan kecil: "+1 (K)". Sutadi tidak tahu apa artinya.
 
 ### Bab 10 — Peta Jalur
@@ -101,7 +101,7 @@ Dokumen kerja untuk novel 700–900 halaman. Pasangan dari [000_langkah2.md](000
 - **POV:** Sutadi.
 - **Tujuan:** Sutadi dan Sukoco mencoba menyelamatkan sebagian nama.
 - **Adegan:** (1) Dua nama bisa dihapus dari daftar lewat surat sakit palsu buatan Wulan. (2) Peta jalur pengiriman ditemukan: lewat Banjarnegara, Wonosobo, lalu ke Semarang; ada tanda stempel bunga seroja. (3) Kurosawa curiga; menghitung ulang daftar; pukul meja. (4) Sastro menggeledah kamar asrama pegawai; Sutadi menyembunyikan salinan di lubang lantai. (5) Dua orang yang diselamatkan ternyata sudah kembali ke desa; satu lagi tidak pernah kembali.
-- **Petunjuk:** ditanam — peta jalur (dibayar Bab 11, 14); "+1 (K)" dibuka Hirose di Bab 11.
+- **Petunjuk:** ditanam — peta jalur (dibayar Bab 11, 14); "+1 (K)" dibuka Hirose di Bab 11; perintah Kurosawa agar Hirose memeriksa buku klinik Dieng (dibayar Bab 11).
 - **Hook:** "+1 (K)" berarti satu orang tambahan: Karsoredjo, dikirim sebelum daftar itu dibuat.
 
 ### Bab 11 — Surat dari Letnan Hirose
@@ -369,6 +369,9 @@ Dokumen kerja untuk novel 700–900 halaman. Pasangan dari [000_langkah2.md](000
 | Cap pos Banjarnegara & surat kaleng | Bab 14 | Bab 18–19 |
 | Stempel bunga seroja Kurosawa | Bab 7 | Bab 27, 36–37 |
 | Peta jalur romusha | Bab 10 | Bab 11, 14, 26 |
+| Peran Sastro sebagai pengawas romusha | Bab 9 | Bab 12, 38 |
+| Kunjungan perwira Jepang ke pesantren Kiai Zainal (mencari "buku lama") | Bab 9 | Bab 13 |
+| Perintah Kurosawa: Hirose memeriksa buku klinik Dieng | Bab 10 | Bab 11 |
 | Surat Hirose | Bab 11 | Bab 26, 36, 38–39 |
 | Lokasi salinan buku tanah | Bab 13 | Bab 38 |
 | Nama samaran "Tjandra" | Bab 24 | Bab 25, 35 |
