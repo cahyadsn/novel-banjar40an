@@ -1,0 +1,154 @@
+# Berkas Kali Kemit — Novel Banjarnegara 1940–1950
+
+Repositori kerja novel sejarah fiksi berjudul **"Berkas Kali Kemit"**, berlatar Banjarnegara dan sekitarnya (Dataran Tinggi Dieng, Sungai Serayu, Kali Kemit) pada periode 1940–1950. Premis utama: seorang mantri polisi muda di Banjarnegara menemukan buku besar tanah yang hilang pada 1940; selama sepuluh tahun, dokumen yang sama diburu oleh tuan perkebunan Belanda, perwira Jepang, pejuang Republik, dan penjual senjata di garis perbatasan — dan nama ayahnya ada di daftar terakhir.
+
+Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, outline) dan **draf bab** novel. Repositori ini bukan aplikasi perangkat lunak; isinya berupa berkas Markdown.
+
+## Struktur Repositori
+
+```
+.
+├── README.md
+├── panduan/                 # Panduan kerja penulis (bibel)
+│   ├── 000_langkah2.md      # Panduan umum menulis novel 700–900 halaman
+│   ├── 001_bibel_kronologi.md   # Premis, tokoh, kronologi dua lapis
+│   ├── 002_outline_40_bab.md    # Outline 40 bab (5 bagian)
+│   ├── 003_bibel_dunia.md       # Bibel dunia latar (peta, istilah, busana, makanan, transportasi, anachronism)
+│   ├── 004_daftar_periksa_catatan_sejarah.md  # Daftar periksa "Catatan Sejarah"
+│   └── 005_catatan_sejarah.md   # Catatan Sejarah (akhir novel)
+└── draft/                   # Draf bab novel
+    ├── bab_01_hujan_di_kantor_perkebunan.md
+    ├── bab_02_sepuluh_tahun_yang_hilang.md
+    ├── ...
+    └── bab_10_peta_jalur.md
+```
+
+## Target dan Struktur Novel
+
+- Target panjang: ±220.000 kata ≈ 800 halaman (A5, 12 pt, spasi longgar).
+- Struktur: **5 bagian, 40 bab**, rata-rata ±5.500 kata per bab (20–22 halaman).
+
+| Bagian | Bab | Periode | Kata | Pertanyaan bagian |
+|---|---|---:|---:|---|
+| I. Bayang Kolonial | 1–6 | 1940 – Maret 1942 | ±30.000 | Siapa membunuh juru tulis perkebunan? |
+| II. Matahari Terbit | 7–15 | Maret 1942 – Agustus 1945 | ±50.000 | Ke mana daftar romusha dikirim? |
+| III. Api Revolusi | 16–22 | Agustus 1945 – Juli 1947 | ±40.000 | Siapa membocorkan gudang senjata? |
+| IV. Garis Kemit | 23–31 | Juli 1947 – Desember 1948 | ±50.000 | Siapa menembak kurir di Kali Kemit? |
+| V. Sisi Timur Fajar | 32–40 | Desember 1948 – 1950 | ±50.000 | Siapa dalang semuanya? |
+
+Setiap bagian punya satu pertanyaan misteri yang terjawab, dan satu pertanyaan baru yang lahir. Setiap petunjuk muncul minimal satu bagian sebelum dijelaskan.
+
+## Premis dan Mesin Rahasia
+
+Premis: mantri polisi muda **Sutadi** menemukan buku besar tanah yang hilang pada 1940. Selama sepuluh tahun, dokumen yang sama diburu oleh tuan perkebunan Belanda, perwira Jepang, pejuang Republik, dan penjual senjata di garis perbatasan — dan nama ayahnya ada di daftar terakhir.
+
+Empat dokumen yang menjadi "mesin rahasia":
+
+1. **Buku Besar Tanah "Letter C" Dieng–Kali Kemit** (1901–1939) — catatan tanah komunal desa; bukti ±3.000 bahu tanah dialihkan ke Van der Meer dengan tanda tangan palsu.
+2. **Daftar Terakhir** — lembar terakhir buku besar: 14 nama saksi desa yang menolak menjual tanah pada 1938, ditulis tangan Karsoredjo (ayah Sutadi).
+3. **Daftar Romusha & Peta Jalur** (1942–1944) — daftar nama yang dikirim sebagai romusha, termasuk 14 nama di Daftar Terakhir.
+4. **Surat Letnan Hirose** (1944) — pengakuan perwira muda Jepang bahwa atasannya menerima uang dari setoran Van der Meer.
+
+Kebenaran akhir (hanya untuk penulis): dalang semuanya adalah **Nyai Rukmi**, penjaga arsip, yang memecah berkas ke beberapa tangan dan memberi rute kurir kepada Belanda tahun 1948 untuk menyelamatkan Desa Joho dan 12 sandera. Kurir **Darwis** mati karena itu. Nama 14 saksi dibacakan di depan warga di Dieng; nama ayah Sutadi dibersihkan.
+
+## Tokoh Utama
+
+| Tokoh | Peran | Rahasia | Terungkap |
+|---|---|---|---|
+| Sutadi | Mantri polisi; protagonis/investigator | Menyimpan satu lembar buku besar sejak 1940 | Bagian I (sebagian), V (utuh) |
+| Wulan | Juru rawat Dieng; pendamping, kurir | Menyembunyikan surat dan salinan Hirose | Bagian II |
+| Tan Bing Liang | Pedagang; jaringan informasi | Nota dagang untuk semua pihak; utang ke Van der Meer | Bagian III |
+| Kiai Zainal | Kiai pesantren | Menyembunyikan salinan buku tanah di bawah pondok | Bagian IV |
+| Letda Sukoco | Perwira TNI; mantan Heiho | Menandatangani surat pengiriman romusha; menyamarkan beberapa nama | Bagian IV–V |
+| Tuan Van der Meer | Pemilik perkebunan tembakau Dieng; antagonis kolonial | Penipuan tanah 1901–1938 | Bagian I (dicurigai), III (terbukti) |
+| Kapten Kurosawa | Perwira intel Jepang; antagonis | Memakai Daftar Terakhir untuk romusha; menerima setoran | Bagian II |
+| Lurah Darsono | Lurah informan | Utang kepada Van der Meer; menjual senjata | Bagian III–IV |
+| Nyai Rukmi | Janda priyayi; penjaga arsip; dalang | Memindahkan berkas dan memberi rute kurir ke Belanda | Bagian V |
+| Mandoer Sastro | Mandor perkebunan | Pembunuh Notowidjojo (1940) | Bagian I (kecurigaan), V (pasti) |
+
+Tokoh nyata (Soemitro Kolopaking, Iskaq Cokroadisuryo, Lukas Kustarya, Letkol Bahrun, Mayor Nasuhi, Amir Fatah, Gatot Subroto, Sanpardi) hanya muncul sebagai latar, tanpa dialog yang memfitnah. Tokoh utama seluruhnya fiktif.
+
+## Latar dan Aturan Dunia
+
+- **Geografi nyata**: Banjarnegara, Sungai Serayu, Kali Kemit, Dieng, Wonosobo, Purwokerto, Joho (Bawang), Karangkobar, Batur, Wanayasa, Gunung Prau, Gunung Slamet.
+- **Peristiwa besar nyata**: Proklamasi, Agresi Militer I/II, Renville, Madiun, Long March, DI/TII.
+- **Tokoh utama fiktif**. Tokoh nyata hanya latar. Antagonis personal (kejahatan, pembunuhan, pengkhianatan) hanya dilakukan tokoh fiktif.
+- **Garis Kali Kemit** (status quo Renville) ada di barat/selatan kota dan memotong jalan Banjarnegara–Purwokerto di Joho. Penyeberangan kurir memakai Sungai Serayu di Joho. Rute Dieng–Karangkobar–Bawang tidak lewat Joho.
+- **Kereta SDS** (Serajoedal Stoomtram Maatschappij) Maos–Purwokerto–Banjarnegara–Wonosobo, 92,1 km. Sebagian jalur Maos–Purwokerto dibongkar dengan tenaga romusha (1942/1943); sesudah itu SDS tidak berjalan lagi. Jangan tampilkan kereta SDS sesudah 1945.
+- **Uang**: uang Jepang (1942–1945); uang NICA "uang merah" (beredar resmi 6 Maret 1946); ORI "uang putih" (30 Oktober 1946). Hindari menyebut rupiah modern.
+- **Lembaga**: BKR (Agustus 1945) → TKR (Oktober 1945) → TRI (Januari 1947) → TNI (3 Juni 1947). RIS berlaku Desember 1949 – Agustus 1950. Provinsi Jawa Tengah baru berlaku 15 Agustus 1950 (UU No. 10 Tahun 1950, ditetapkan 4 Juli 1950).
+
+## Panduan Penulisan
+
+Berkas panduan memuat aturan yang wajib diikuti:
+
+- **Istilah zaman** (kolonial, pendudukan Jepang, revolusi) — lihat `003_bibel_dunia.md` bagian 2.
+- **Busana** sesuai kelas, zaman, dan keadaan (perang/kelangkaan) — bagian 3.
+- **Makanan** khas Banyumas: kraca (keong sawah berbumbu) dan pindang kumpe. Jangan sebut oncom, cengkaruk, atau kerupuk karak sebagai khas Banyumas; "dawet ayu" baru dikenal lewat lagu 1970–80-an.
+- **Daftar anachronism** (organisasi, pangkat, lembaga, uang, teknologi, makanan, bahasa) — bagian 6.
+- **Cek cepat 10 pertanyaan** sebelum menulis bab — bagian 7.
+- **Verifikasi fakta** — tabel status (yakin / perlu dicek / sumber berbeda) di `001_bibel_kronologi.md` bagian 6 dan `003_bibel_dunia.md` bagian 8.
+- Target menulis: 1.500–2.000 kata per hari, 5–6 hari seminggu. Draf 220.000 kata selesai dalam 4–6 bulan. Jangan menyunting saat menulis; catat masalah di file terpisah.
+
+## Status Draf
+
+Draf yang sudah ditulis (Bab 1–10, Bagian I "Bayang Kolonial" lengkap + awal Bagian II "Matahari Terbit"):
+
+| Bab | Judul | Periode | POV | Kata |
+|---:|---|---|---|---:|
+| 1 | Hujan di Kantor Perkebunan | April 1940 | Sutadi | ±5.500 |
+| 2 | Sepuluh Tahun yang Hilang | April 1940 | Sutadi | ±5.400 |
+| 3 | Nama Ayah | April–Mei 1940 | Sutadi | ±5.600 |
+| 4 | Pasar dan Surat Utang | Mei 1940 | Sutadi | ±5.600 |
+| 5 | Empat Belas Nama | Juni–Agustus 1940 | Sutadi | ±6.300 |
+| 6 | Matahari di Kalijati | Januari–Maret 1942 | Sutadi, Wulan | ±5.600 |
+| 7 | Kantor Baru | April–Juni 1942 | Sutadi | ±5.500 |
+| 8 | Tembako Garangan | Juli–September 1942 | Wulan | ±5.400 |
+| 9 | Daftar yang Dikirim | Februari 1943 | Sutadi | ±5.500 |
+| 10 | Peta Jalur | Juli 1943 | Sutadi | ±5.500 |
+
+Total draf saat ini: ±55.800 kata (sekitar 25% dari target 220.000). Bab 11–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+
+## Cara Menggunakan Repositori
+
+1. Baca `panduan/000_langkah2.md` untuk gambaran umum menulis novel.
+2. Baca `panduan/001_bibel_kronologi.md` untuk premis, tokoh, dan kronologi dua lapis.
+3. Baca `panduan/002_outline_40_bab.md` untuk outline bab dan pelacak petunjuk.
+4. Baca `panduan/003_bibel_dunia.md` untuk aturan dunia (peta, istilah, busana, makanan, transportasi, anachronism).
+5. Periksa `panduan/004_daftar_periksa_catatan_sejarah.md` dan `panduan/005_catatan_sejarah.md` sebelum menulis "Catatan Sejarah" di akhir novel.
+6. Draf bab disimpan di folder `draft/` dengan nama `bab_NN_judul.md`. Setiap draf memuat header Waktu/Tempat, POV, lalu teks, diakhiri dengan "Petunjuk yang ditanam" dan "Hook".
+7. Perbarui tabel verifikasi fakta (`001_bibel_kronologi.md` bagian 6, `003_bibel_dunia.md` bagian 8) bila ada sumber baru.
+8. Catat masalah dan ide revisi di file terpisah, jangan menyunting saat menulis.
+
+## Catatan Fakta dan Sumber
+
+- Latar nyata: Banjarnegara di lembah Sungai Serayu, bagian Keresidenan Banyumas; utaranya Dataran Tinggi Dieng.
+- Fakta nyata (N) dan sumber berbeda (N?) dicatat di `005_catatan_sejarah.md` dan `004_daftar_periksa_catatan_sejarah.md`.
+- Sumber utama: Disarpus Banjarnegara, ESI Kemendikbud, jurnal UNY/UNNES/UGM, repositori UMP, Mongabay, dan lain-lain (lihat `000_langkah2.md` bagian "Sumber utama").
+- Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
+
+## Change Log
+
+### [1.0.0] — 2026-12-28 — Initial release
+
+- Rilis awal repositori: 16 berkas (6 panduan + 10 draf bab).
+- `panduan/000_langkah2.md`: panduan umum menulis novel 700–900 halaman, struktur 5 bagian × 40 bab, premis utama "Berkas Kali Kemit", langkah penulisan, fakta sejarah penting, daftar sumber.
+- `panduan/001_bibel_kronologi.md`: bibel tokoh dan kronologi dua lapis 1940–1950; premis, aturan tokoh nyata/fiktif, lima lapis misteri, bibel tokoh (protagonis, pendamping, antagonis, pendukung, tokoh nyata sebagai latar), tiga lingkaran intrik, kronologi dua lapis, catatan sumber berbeda, tabel verifikasi fakta.
+- `panduan/002_outline_40_bab.md`: outline 40 bab dengan Waktu/Tempat, POV, Tujuan, Adegan, Petunjuk (ditanam/dibayar), Hook; pelacak petunjuk; catatan penulisan.
+- `panduan/003_bibel_dunia.md`: bibel dunia latar — peta tempat, istilah zaman (kolonial, Jepang, revolusi), mata uang/takaran/waktu, sapaan/gelar/bahasa, busana, makanan, transportasi, daftar anachronism, cek cepat sebelum menulis, catatan verifikasi.
+- `panduan/004_daftar_periksa_catatan_sejarah.md`: daftar periksa "Catatan Sejarah" (fakta nyata dan sumber berbeda).
+- `panduan/005_catatan_sejarah.md`: Catatan Sejarah akhir novel (bagian nyata, sumber berbeda, fiktif, sumber).
+- `draft/bab_01` s.d. `draft/bab_10`: draf Bab 1–10 (Bagian I lengkap + awal Bagian II), ±55.800 kata, dengan header Waktu/Tempat, POV, teks, Petunjuk yang ditanam, Hook.
+
+### Cara mencatat perubahan berikutnya
+
+Setiap perubahan dicatat dengan format:
+
+```
+### [x.y.z] — YYYY-MM-DD — Ringkasan singkat
+- Draf / Panduan / Fakta / Struktur: berkas yang berubah dan alasan (bila penting).
+```
+
+### Riwayat singkat (git)
+
+- `20f3e02` ✨ Initial releases — rilis awal (2026-12-28).
