@@ -24,7 +24,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_11_surat_dari_letnan_hirose.md
     ├── bab_12_kawah_sileri.md
     ├── bab_13_yang_menolak.md
-    └── bab_14_koper_kurosawa.md
+    ├── bab_14_koper_kurosawa.md
+    └── bab_15_matahari_terbenam.md
 ```
 
 ## Target dan Struktur Novel
@@ -96,7 +97,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–14, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" berjalan):
+Draf yang sudah ditulis (Bab 1–15, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -114,8 +115,9 @@ Draf yang sudah ditulis (Bab 1–14, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 12 | Kawah Sileri | 1944 | Wulan, Sutadi | ±5.600 |
 | 13 | Yang Menolak | Akhir 1944 | Sutadi | ±6.000 |
 | 14 | Koper Kurosawa | Januari 1945 | Sutadi | ±5.800 |
+| 15 | Matahari Terbenam | 15–23 Agustus 1945 | Sutadi, lalu Wulan | ±5.800 |
 
-Total draf saat ini: ±78.500 kata (sekitar 36% dari target 220.000). Bab 15–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±84.300 kata (sekitar 38% dari target 220.000). Bab 16–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -136,6 +138,12 @@ Total draf saat ini: ±78.500 kata (sekitar 36% dari target 220.000). Bab 15–4
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.3.0] — 2026-12-29 — Bab 15: Matahari Terbenam
+
+- Draf: `draft/bab_15_matahari_terbenam.md` (Sutadi, lalu Wulan, ±5.800 kata) ditambahkan. 15–23 Agustus 1945: Jepang menyerah dan Letnan Takeda melarang kertas keluar; koper Kurosawa hilang bersama Kurosawa dan Kempetai Wonosobo menggerebek ruang Kurosawa; Sutadi menyelamatkan sampul berkas "KEMIT"; Takeda membakar arsip lama dan Sutadi menyelamatkan tiga karung ke toko Tan Bing Liang; pemuda kota mengumpulkan senjata dari Kapten Sakai dan Sukoco masuk barisan pemuda; Wulan menyembunyikan surat pengakuan Letnan Hirose dan kabar Proklamasi sampai ke Banjarnegara.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 15.
+- Ringkasan: 15 dari 40 bab selesai; total draf ±84.300 kata. Bagian II "Matahari Terbit" lengkap.
 
 ### [1.2.0] — 2026-12-29 — Bab 14: Koper Kurosawa
 
@@ -178,3 +186,4 @@ Setiap perubahan dicatat dengan format:
 - `8a4c079` draft: Bab 11 — Surat dari Letnan Hirose.
 - `1b7b987` draft: Bab 12 — Kawah Sileri.
 - `e01609a` draft: Bab 13 — Yang Menolak, dan perbarui README.
+- `6b884c4` draft: Bab 14 — Koper Kurosawa, dan perbarui README.
