@@ -26,7 +26,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_13_yang_menolak.md
     ├── bab_14_koper_kurosawa.md
     ├── bab_15_matahari_terbenam.md
-    └── bab_16_bendera_di_alun_alun.md
+    ├── bab_16_bendera_di_alun_alun.md
+    └── bab_17_gudang_pecah.md
 ```
 
 ## Target dan Struktur Novel
@@ -98,7 +99,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–16, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + awal Bagian III "Api Revolusi"):
+Draf yang sudah ditulis (Bab 1–17, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + awal Bagian III "Api Revolusi"):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -118,8 +119,9 @@ Draf yang sudah ditulis (Bab 1–16, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 14 | Koper Kurosawa | Januari 1945 | Sutadi | ±5.800 |
 | 15 | Matahari Terbenam | 15–23 Agustus 1945 | Sutadi, lalu Wulan | ±5.800 |
 | 16 | Bendera di Alun-Alun | 17 Agustus – 5 September 1945 | Sutadi | ±5.800 |
+| 17 | Gudang Pecah | September 1945 | Sutadi | ±5.500 |
 
-Total draf saat ini: ±90.100 kata (sekitar 41% dari target 220.000). Bab 17–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±95.600 kata (sekitar 43% dari target 220.000). Bab 18–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -140,6 +142,12 @@ Total draf saat ini: ±90.100 kata (sekitar 41% dari target 220.000). Bab 17–4
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.5.0] — 2026-12-29 — Bab 17: Gudang Pecah
+
+- Draf: `draft/bab_17_gudang_pecah.md` (Sutadi, ±5.500 kata) ditambahkan. September 1945: gudang senjata ex-Jepang diperiksa — 9 senapan, 2 pistol, dan setengah peti amunisi hilang, gembok dibuka dengan kunci, sobekan kertas krem bertulisan huruf Cina dan angka terselip di gembok; Pak Wignyo mengaku pernah ditanyai orang bertopi lebar; markas laskar di rumah kosong bekas toko kain — utusan Karangkobar dan Wanayasa menuntut senjata, daftar toko Tionghoa ditempel dan Toko Tan disilang, Sutadi mencabutnya; surat kaleng kedua datang dengan cap pos Banjarnegara 18 9 45 — "SENJATA YANG HILANG ADA DI TOKO YANG KAU TOLAK MENJAGA"; wedana polisi menolak izin geledah karena hanya sobekan kertas; Tan bersikeras tidak tahu dan meminta polisi membawa surat perintah; markas penuh, laskar mengancam akan menangkap pedagang itu sendiri, Sutadi berjanji berdiri di depan pintu Toko Tan.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 17.
+- Ringkasan: 17 dari 40 bab selesai; total draf ±95.600 kata. Awal Bagian III "Api Revolusi".
 
 ### [1.4.0] — 2026-12-29 — Bab 16: Bendera di Alun-Alun
 
@@ -196,3 +204,4 @@ Setiap perubahan dicatat dengan format:
 - `e01609a` draft: Bab 13 — Yang Menolak, dan perbarui README.
 - `6b884c4` draft: Bab 14 — Koper Kurosawa, dan perbarui README.
 - `3806eaf` draft: Bab 15 — Matahari Terbenam, dan perbarui README.
+- `992e1ce` draft: Bab 16 — Bendera di Alun-Alun, dan perbarui README.
