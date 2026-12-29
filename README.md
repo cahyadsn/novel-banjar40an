@@ -20,7 +20,10 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_01_hujan_di_kantor_perkebunan.md
     ├── bab_02_sepuluh_tahun_yang_hilang.md
     ├── ...
-    └── bab_10_peta_jalur.md
+    ├── bab_10_peta_jalur.md
+    ├── bab_11_surat_dari_letnan_hirose.md
+    ├── bab_12_kawah_sileri.md
+    └── bab_13_yang_menolak.md
 ```
 
 ## Target dan Struktur Novel
@@ -92,7 +95,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–10, Bagian I "Bayang Kolonial" lengkap + awal Bagian II "Matahari Terbit"):
+Draf yang sudah ditulis (Bab 1–13, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" berjalan):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -106,8 +109,11 @@ Draf yang sudah ditulis (Bab 1–10, Bagian I "Bayang Kolonial" lengkap + awal B
 | 8 | Tembako Garangan | Juli–September 1942 | Wulan | ±5.400 |
 | 9 | Daftar yang Dikirim | Februari 1943 | Sutadi | ±5.500 |
 | 10 | Peta Jalur | Juli 1943 | Sutadi | ±5.500 |
+| 11 | Surat dari Letnan Hirose | Desember 1943 – Januari 1944 | Wulan | ±5.300 |
+| 12 | Kawah Sileri | 1944 | Wulan, Sutadi | ±5.600 |
+| 13 | Yang Menolak | Akhir 1944 | Sutadi | ±6.000 |
 
-Total draf saat ini: ±55.800 kata (sekitar 25% dari target 220.000). Bab 11–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±72.700 kata (sekitar 33% dari target 220.000). Bab 14–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -128,6 +134,13 @@ Total draf saat ini: ±55.800 kata (sekitar 25% dari target 220.000). Bab 11–4
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.1.0] — 2026-12-29 — Bab 11–13 dan pembaruan pelacak petunjuk
+
+- Draf: `draft/bab_11_surat_dari_letnan_hirose.md` (Wulan, ±5.300 kata), `draft/bab_12_kawah_sileri.md` (Wulan/Sutadi, ±5.600 kata), dan `draft/bab_13_yang_menolak.md` (Sutadi, ±6.000 kata) ditambahkan.
+- Panduan: `panduan/002_outline_40_bab.md` — tiga petunjuk ekstra Bab 9–10 masuk ke field per-bab dan tabel Pelacak Petunjuk (Sastro pengawas romusha; kunjungan perwira Jepang ke pesantren Kiai Zainal; perintah Kurosawa agar Hirose memeriksa buku klinik Dieng).
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 11–13.
+- Ringkasan: 13 dari 40 bab selesai; total draf ±72.700 kata.
 
 ### [1.0.0] — 2026-12-28 — Initial release
 
@@ -152,3 +165,7 @@ Setiap perubahan dicatat dengan format:
 ### Riwayat singkat (git)
 
 - `20f3e02` ✨ Initial releases — rilis awal (2026-12-28).
+- `1790120` docs: tambah README.md komprehensif dengan Change Log.
+- `48e04e5` docs: tambah 3 clue tak terlacak ke pelacak petunjuk (Bab 9–10).
+- `8a4c079` draft: Bab 11 — Surat dari Letnan Hirose.
+- `1b7b987` draft: Bab 12 — Kawah Sileri.
