@@ -27,7 +27,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_14_koper_kurosawa.md
     ├── bab_15_matahari_terbenam.md
     ├── bab_16_bendera_di_alun_alun.md
-    └── bab_17_gudang_pecah.md
+    ├── bab_17_gudang_pecah.md
+    └── bab_18_surat_kaleng.md
 ```
 
 ## Target dan Struktur Novel
@@ -99,7 +100,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–17, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + awal Bagian III "Api Revolusi"):
+Draf yang sudah ditulis (Bab 1–18, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + awal Bagian III "Api Revolusi"):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -120,8 +121,9 @@ Draf yang sudah ditulis (Bab 1–17, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 15 | Matahari Terbenam | 15–23 Agustus 1945 | Sutadi, lalu Wulan | ±5.800 |
 | 16 | Bendera di Alun-Alun | 17 Agustus – 5 September 1945 | Sutadi | ±5.800 |
 | 17 | Gudang Pecah | September 1945 | Sutadi | ±5.500 |
+| 18 | Surat Kaleng | Oktober 1945 – Januari 1946 | Sutadi | ±6.500 |
 
-Total draf saat ini: ±95.600 kata (sekitar 43% dari target 220.000). Bab 18–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±102.100 kata (sekitar 46% dari target 220.000). Bab 19–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -142,6 +144,12 @@ Total draf saat ini: ±95.600 kata (sekitar 43% dari target 220.000). Bab 18–4
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.6.0] — 2026-12-29 — Bab 18: Surat Kaleng
+
+- Draf: `draft/bab_18_surat_kaleng.md` (Sutadi, ±6.500 kata) ditambahkan. Oktober 1945–Januari 1946: Sutadi mencocokkan sobekan kertas krem dari gembok dengan buku dagang Tan — huruf Cina dan angka cocok, tetapi angka sobekan lebih kecil dan tegak; dua saksi (Kromo dan Mardi) melihat dua karung dibawa orang bertopi lebar dari belakang toko Tan; Tan bersikeras tidak tahu dan menagih penolakan perlindungan September; wedana polisi menandatangani surat perintah 4 Januari 1946; Sutadi mengumumkan Tan sebagai tersangka di markas laskar, gudang diperiksa dan bersih, malamnya toko Tan terbakar dan Kim Hok tewas ditembak — di bawah tubuhnya ada amplop kuning dialamatkan kepada Sutadi, belum dibuka; ikat kepala merah putih ditemukan di ujung gang.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 18.
+- Ringkasan: 18 dari 40 bab selesai; total draf ±102.100 kata.
 
 ### [1.5.0] — 2026-12-29 — Bab 17: Gudang Pecah
 
@@ -205,3 +213,4 @@ Setiap perubahan dicatat dengan format:
 - `6b884c4` draft: Bab 14 — Koper Kurosawa, dan perbarui README.
 - `3806eaf` draft: Bab 15 — Matahari Terbenam, dan perbarui README.
 - `992e1ce` draft: Bab 16 — Bendera di Alun-Alun, dan perbarui README.
+- `97f0001` draft: Bab 17 — Gudang Pecah, dan perbarui README.
