@@ -23,7 +23,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_10_peta_jalur.md
     ├── bab_11_surat_dari_letnan_hirose.md
     ├── bab_12_kawah_sileri.md
-    └── bab_13_yang_menolak.md
+    ├── bab_13_yang_menolak.md
+    └── bab_14_koper_kurosawa.md
 ```
 
 ## Target dan Struktur Novel
@@ -95,7 +96,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–13, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" berjalan):
+Draf yang sudah ditulis (Bab 1–14, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" berjalan):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -112,8 +113,9 @@ Draf yang sudah ditulis (Bab 1–13, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 11 | Surat dari Letnan Hirose | Desember 1943 – Januari 1944 | Wulan | ±5.300 |
 | 12 | Kawah Sileri | 1944 | Wulan, Sutadi | ±5.600 |
 | 13 | Yang Menolak | Akhir 1944 | Sutadi | ±6.000 |
+| 14 | Koper Kurosawa | Januari 1945 | Sutadi | ±5.800 |
 
-Total draf saat ini: ±72.700 kata (sekitar 33% dari target 220.000). Bab 14–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±78.500 kata (sekitar 36% dari target 220.000). Bab 15–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -134,6 +136,12 @@ Total draf saat ini: ±72.700 kata (sekitar 33% dari target 220.000). Bab 14–4
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.2.0] — 2026-12-29 — Bab 14: Koper Kurosawa
+
+- Draf: `draft/bab_14_koper_kurosawa.md` (Sutadi, ±5.800 kata) ditambahkan. Awal 1945: Kurosawa menyiapkan koper arsip (peta jalur dan berkas "KEMIT") untuk dibawa ke Semarang; Wulan menolak menyerahkan surat Hirose tetapi memberi salinan peta; Sukoco menahan Kurosawa dengan urusan surat; Sutadi melihat Van der Meer menyerahkan amplop dan menemukan surat kaleng bercap pos Banjarnegara; Kurosawa berangkat lebih cepat dari rencana.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 14.
+- Ringkasan: 14 dari 40 bab selesai; total draf ±78.500 kata.
 
 ### [1.1.0] — 2026-12-29 — Bab 11–13 dan pembaruan pelacak petunjuk
 
@@ -169,3 +177,4 @@ Setiap perubahan dicatat dengan format:
 - `48e04e5` docs: tambah 3 clue tak terlacak ke pelacak petunjuk (Bab 9–10).
 - `8a4c079` draft: Bab 11 — Surat dari Letnan Hirose.
 - `1b7b987` draft: Bab 12 — Kawah Sileri.
+- `e01609a` draft: Bab 13 — Yang Menolak, dan perbarui README.
