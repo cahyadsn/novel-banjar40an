@@ -25,7 +25,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_12_kawah_sileri.md
     ├── bab_13_yang_menolak.md
     ├── bab_14_koper_kurosawa.md
-    └── bab_15_matahari_terbenam.md
+    ├── bab_15_matahari_terbenam.md
+    └── bab_16_bendera_di_alun_alun.md
 ```
 
 ## Target dan Struktur Novel
@@ -97,7 +98,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–15, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap):
+Draf yang sudah ditulis (Bab 1–16, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + awal Bagian III "Api Revolusi"):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -116,8 +117,9 @@ Draf yang sudah ditulis (Bab 1–15, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 13 | Yang Menolak | Akhir 1944 | Sutadi | ±6.000 |
 | 14 | Koper Kurosawa | Januari 1945 | Sutadi | ±5.800 |
 | 15 | Matahari Terbenam | 15–23 Agustus 1945 | Sutadi, lalu Wulan | ±5.800 |
+| 16 | Bendera di Alun-Alun | 17 Agustus – 5 September 1945 | Sutadi | ±5.800 |
 
-Total draf saat ini: ±84.300 kata (sekitar 38% dari target 220.000). Bab 16–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±90.100 kata (sekitar 41% dari target 220.000). Bab 17–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -138,6 +140,12 @@ Total draf saat ini: ±84.300 kata (sekitar 38% dari target 220.000). Bab 16–4
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.4.0] — 2026-12-29 — Bab 16: Bendera di Alun-Alun
+
+- Draf: `draft/bab_16_bendera_di_alun_alun.md` (Sutadi, ±5.800 kata) ditambahkan. 17 Agustus – 5 September 1945: kota belum tahu kabar Proklamasi; bekas PETA/Heiho/Seinendan berkumpul di alun-alun dan bergabung dengan BKR; Sukoco masuk BKR dan membentuk pos keamanan; gudang senjata ex-Jepang di pinggir kota dijaga Pak Wignyo; daftar toko Tionghoa beredar di pasar (Toko Tan ditandai silang); Sutadi menolak permintaan perlindungan Tan; Residen Iskaq Cokroadisuryo mengumumkan Proklamasi pada sidang KNI Keresidenan 5 September 1945; bendera Jepang diturunkan, bendera merah putih dikibarkan; malamnya gudang senjata dibobol.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 16.
+- Ringkasan: 16 dari 40 bab selesai; total draf ±90.100 kata. Awal Bagian III "Api Revolusi".
 
 ### [1.3.0] — 2026-12-29 — Bab 15: Matahari Terbenam
 
@@ -187,3 +195,4 @@ Setiap perubahan dicatat dengan format:
 - `1b7b987` draft: Bab 12 — Kawah Sileri.
 - `e01609a` draft: Bab 13 — Yang Menolak, dan perbarui README.
 - `6b884c4` draft: Bab 14 — Koper Kurosawa, dan perbarui README.
+- `3806eaf` draft: Bab 15 — Matahari Terbenam, dan perbarui README.
