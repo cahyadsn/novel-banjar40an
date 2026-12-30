@@ -28,7 +28,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_15_matahari_terbenam.md
     ├── bab_16_bendera_di_alun_alun.md
     ├── bab_17_gudang_pecah.md
-    └── bab_18_surat_kaleng.md
+    ├── bab_18_surat_kaleng.md
+    └── bab_19_harga_salah_tuduh.md
 ```
 
 ## Target dan Struktur Novel
@@ -100,7 +101,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–18, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + awal Bagian III "Api Revolusi"):
+Draf yang sudah ditulis (Bab 1–19, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + awal Bagian III "Api Revolusi"):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -122,8 +123,9 @@ Draf yang sudah ditulis (Bab 1–18, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 16 | Bendera di Alun-Alun | 17 Agustus – 5 September 1945 | Sutadi | ±5.800 |
 | 17 | Gudang Pecah | September 1945 | Sutadi | ±5.500 |
 | 18 | Surat Kaleng | Oktober 1945 – Januari 1946 | Sutadi | ±6.500 |
+| 19 | Harga Salah Tuduh | Oktober–November 1946 | Sutadi | ±5.900 |
 
-Total draf saat ini: ±102.100 kata (sekitar 46% dari target 220.000). Bab 19–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±108.000 kata (sekitar 49% dari target 220.000). Bab 20–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -144,6 +146,12 @@ Total draf saat ini: ±102.100 kata (sekitar 46% dari target 220.000). Bab 19–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.7.0] — 2026-12-30 — Bab 19: Harga Salah Tuduh
+
+- Draf: `draft/bab_19_harga_salah_tuduh.md` (Sutadi, ±5.900 kata) ditambahkan. Oktober–November 1946: di rumah duka, Tan menagih penolakan perlindungan September 1945 dan salah tuduh 8 Oktober; Sutadi membuka amplop Kim Hok — salinan nota halaman 34 berbeda tulisan dari sobekan gembok, dan ikat kepala merah putih menunjukkan penembak datang karena nama Tan disebut; Sutadi memeriksa buku kirim kantor pos (dua surat kaleng, tanda tangan "Tjandra"), lalu setelah ORI beredar menemukan daftar toko Tionghoa di kertas folio kantor dengan tulisan miring ke kanan; wedana polisi menolak bukti itu; Lurah Darsono menandatangani surat pengantar dengan tulisan yang sama, tetapi juru tulis Joho tidak mengenal orang bernama Tjandra; Sutadi menulis surat permintaan maaf kepada Tan, dan Tan menjawab: "Buktikan dengan besi, bukan kertas."
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 19.
+- Ringkasan: 19 dari 40 bab selesai; total draf ±108.000 kata.
 
 ### [1.6.0] — 2026-12-29 — Bab 18: Surat Kaleng
 
