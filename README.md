@@ -29,7 +29,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_16_bendera_di_alun_alun.md
     ├── bab_17_gudang_pecah.md
     ├── bab_18_surat_kaleng.md
-    └── bab_19_harga_salah_tuduh.md
+    ├── bab_19_harga_salah_tuduh.md
+    └── bab_20_bom_tarik.md
 ```
 
 ## Target dan Struktur Novel
@@ -101,7 +102,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–19, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + awal Bagian III "Api Revolusi"):
+Draf yang sudah ditulis (Bab 1–20, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + awal Bagian III "Api Revolusi"):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -124,8 +125,9 @@ Draf yang sudah ditulis (Bab 1–19, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 17 | Gudang Pecah | September 1945 | Sutadi | ±5.500 |
 | 18 | Surat Kaleng | Oktober 1945 – Januari 1946 | Sutadi | ±6.500 |
 | 19 | Harga Salah Tuduh | Oktober–November 1946 | Sutadi | ±5.900 |
+| 20 | Bom Tarik (kilas balik) | Oktober 1947 (bingkai November 1947) | Sutadi, Bu Sanpardi | ±5.400 |
 
-Total draf saat ini: ±108.000 kata (sekitar 49% dari target 220.000). Bab 20–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±113.500 kata (sekitar 52% dari target 220.000). Bab 21–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -146,6 +148,12 @@ Total draf saat ini: ±108.000 kata (sekitar 49% dari target 220.000). Bab 20–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.8.0] — 2026-12-30 — Bab 20: Bom Tarik (kilas balik)
+
+- Draf: `draft/bab_20_bom_tarik.md` (Sutadi, lalu Bu Sanpardi, ±5.400 kata) ditambahkan. November 1947 (bingkai): di pos Joho Sutadi menulis laporan perjalanannya ke Purwanegara; kilas balik 8–12 Oktober 1947: setelah Agresi Militer I, ia menyeberang garis bersama kurir laskar Darto ke Dusun Kalimendong, Desa Danaraja; bom tarik menghancurkan truk Belanda (1 overste + 9 prajurit); Sutadi menolong korban sipil lalu bersembunyi di lumbung; POV Bu Sanpardi (Mbok Rati): ia bersaksi tentang kedatangan Sutadi, diinterogasi tentara Belanda, dan menunjukkan laci karcis kereta SDS — tiap kurir meninggalkan satu karcis; Sanpardi berkata: "Yang menanam bom di sini bukan yang menjual senjatanya."
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 20.
+- Ringkasan: 20 dari 40 bab selesai; total draf ±113.500 kata.
 
 ### [1.7.0] — 2026-12-30 — Bab 19: Harga Salah Tuduh
 
