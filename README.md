@@ -35,7 +35,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_22_agresi_pertama.md
     ├── bab_23_kali_kemit.md
     ├── bab_24_karcis_kereta.md
-    └── bab_25_nama_samaran.md
+    ├── bab_25_nama_samaran.md
+    └── bab_26_hijrah.md
 ```
 
 ## Target dan Struktur Novel
@@ -107,7 +108,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–25, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + awal Bagian IV "Garis Kemit"):
+Draf yang sudah ditulis (Bab 1–26, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + awal Bagian IV "Garis Kemit"):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -136,8 +137,9 @@ Draf yang sudah ditulis (Bab 1–25, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 23 | Kali Kemit | Agustus–November 1947 | Sutadi | ±5.400 |
 | 24 | Karcis Kereta | Januari–Februari 1948 | Sutadi | ±5.300 |
 | 25 | Nama Samaran | Februari 1948 | Sutadi | ±5.000 |
+| 26 | Hijrah | Februari–Maret 1948 | Sutadi, lalu Wulan | ±5.600 |
 
-Total draf saat ini: ±140.500 kata (sekitar 64% dari target 220.000). Bab 26–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±146.200 kata (sekitar 66% dari target 220.000). Bab 27–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -158,6 +160,12 @@ Total draf saat ini: ±140.500 kata (sekitar 64% dari target 220.000). Bab 26–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.14.0] — 2026-12-31 — Bab 26: Hijrah
+
+- Draf: `draft/bab_26_hijrah.md` (Sutadi, lalu Wulan, ±5.600 kata) ditambahkan. Februari–Maret 1948: pasukan Siliwangi hijrah dari barat dan ditempatkan di wilayah Banjarnegara; Letnan Satu Hidayat memakai Sutadi sebagai penyusun peta jalur, sementara Sukoco cemburu pada kepercayaan itu; Wulan membuka tas Hirose di klinik Joho dan membaca ulang surat pengakuan, daftar romusha, dan peta jalur berstempel bunga seroja; Sutadi dan Wulan bicara jujur tentang perasaan mereka di teras klinik; Wulan menyalin ulang Surat Hirose dan Sutadi menandatanganinya sebagai saksi; Darwis disiapkan membawa salinan ke Lauw Kim Seng di Purwokerto untuk disahkan notaris Oei Kiem Tjoan; Nyai Rukmi mengatur rute perahu di Sungai Serayu lewat tengah malam dan melarang lewat jembatan.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 26.
+- Ringkasan: 26 dari 40 bab selesai; total draf ±146.200 kata.
 
 ### [1.13.0] — 2026-12-31 — Bab 25: Nama Samaran
 
