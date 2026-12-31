@@ -30,7 +30,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_17_gudang_pecah.md
     ├── bab_18_surat_kaleng.md
     ├── bab_19_harga_salah_tuduh.md
-    └── bab_20_bom_tarik.md
+    ├── bab_20_bom_tarik.md
+    └── bab_21_laskar_dan_republik.md
 ```
 
 ## Target dan Struktur Novel
@@ -102,7 +103,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–20, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + awal Bagian III "Api Revolusi"):
+Draf yang sudah ditulis (Bab 1–21, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + awal Bagian III "Api Revolusi"):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -126,8 +127,9 @@ Draf yang sudah ditulis (Bab 1–20, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 18 | Surat Kaleng | Oktober 1945 – Januari 1946 | Sutadi | ±6.500 |
 | 19 | Harga Salah Tuduh | Oktober–November 1946 | Sutadi | ±5.900 |
 | 20 | Bom Tarik (kilas balik) | Oktober 1947 (bingkai November 1947) | Sutadi, Bu Sanpardi | ±5.400 |
+| 21 | Laskar dan Republik | Mei–Juni 1947 | Sutadi | ±5.900 |
 
-Total draf saat ini: ±113.500 kata (sekitar 52% dari target 220.000). Bab 21–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±119.400 kata (sekitar 54% dari target 220.000). Bab 22–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -148,6 +150,12 @@ Total draf saat ini: ±113.500 kata (sekitar 52% dari target 220.000). Bab 21–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.9.0] — 2026-12-31 — Bab 21: Laskar dan Republik
+
+- Draf: `draft/bab_21_laskar_dan_republik.md` (Sutadi, ±5.900 kata) ditambahkan. Mei–Juni 1947: 3 Juni 1947 TNI dibentuk dan Sukoco resmi perwira TNI; Sutadi membawa surat kaleng, salinan nota, surat Kim Hok, dan catatan kantor pos ke wedana polisi, tetapi wedana takut kepada lurah dan meminta Sutadi menunggu; Kiai Zainal menengahi, meminta Sutadi menunggu, dan menyembunyikan salinan bukti di peti hitam pesantren; Lurah Darsono menyerang balik dengan surat ke kabupaten dan surat pernyataan 32 warga yang menuduh Sutadi melindungi "pedagang Tionghoa"; Wulan memindahkan tas Hirose (surat Hirose, daftar romusha, peta jalur) ke lubang di bawah papan lantai kamar obat klinik Dieng; 20 Juni 1947 radio mengabarkan Belanda menolak perjanjian Linggajati dan pasukan bergerak, lalu Darsono mengirim surat ajakan berdamai.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 21.
+- Ringkasan: 21 dari 40 bab selesai; total draf ±119.400 kata.
 
 ### [1.8.0] — 2026-12-30 — Bab 20: Bom Tarik (kilas balik)
 
