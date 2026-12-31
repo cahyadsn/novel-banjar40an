@@ -33,7 +33,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_20_bom_tarik.md
     ├── bab_21_laskar_dan_republik.md
     ├── bab_22_agresi_pertama.md
-    └── bab_23_kali_kemit.md
+    ├── bab_23_kali_kemit.md
+    └── bab_24_karcis_kereta.md
 ```
 
 ## Target dan Struktur Novel
@@ -105,7 +106,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–23, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + awal Bagian IV "Garis Kemit"):
+Draf yang sudah ditulis (Bab 1–24, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + awal Bagian IV "Garis Kemit"):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -132,8 +133,9 @@ Draf yang sudah ditulis (Bab 1–23, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 21 | Laskar dan Republik | Mei–Juni 1947 | Sutadi | ±5.900 |
 | 22 | Agresi Pertama | 21 Juli 1947 | Sutadi | ±5.400 |
 | 23 | Kali Kemit | Agustus–November 1947 | Sutadi | ±5.400 |
+| 24 | Karcis Kereta | Januari–Februari 1948 | Sutadi | ±5.300 |
 
-Total draf saat ini: ±130.200 kata (sekitar 59% dari target 220.000). Bab 24–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±135.500 kata (sekitar 62% dari target 220.000). Bab 25–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -154,6 +156,12 @@ Total draf saat ini: ±130.200 kata (sekitar 59% dari target 220.000). Bab 24–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.12.0] — 2026-12-31 — Bab 24: Karcis Kereta
+
+- Draf: `draft/bab_24_karcis_kereta.md` (Sutadi, ±5.300 kata) ditambahkan. Januari–Februari 1948: mantel Wardi ditemukan di akar bambu dengan karcis kereta SDS bercap SOKANANDI (1941) di saku kanan dan kertas bertulis "Tjandra" di saku kiri; 17 Januari 1948 Perjanjian Renville ditandatangani dan garis status quo ditandai patok putih di Joho dalam upacara kecil yang dijaga TNI dan Belanda di dua ujung jalan; Sutadi menelusuri asal karcis di Stasiun Banjarnegara kepada penjual tiket lama Pak Djani dan membeli satu ikat karcis lama di pasar; ia mencurigai jaringan Tan Bing Liang, tetapi Tan membantah keras dan menyerahkan buku dagangnya; di buku itu tertulis "Tjandra — bukan pembeli. Pesanan D."
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 24.
+- Ringkasan: 24 dari 40 bab selesai; total draf ±135.500 kata.
 
 ### [1.11.0] — 2026-12-31 — Bab 23: Kali Kemit
 
