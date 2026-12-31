@@ -34,7 +34,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_21_laskar_dan_republik.md
     ├── bab_22_agresi_pertama.md
     ├── bab_23_kali_kemit.md
-    └── bab_24_karcis_kereta.md
+    ├── bab_24_karcis_kereta.md
+    └── bab_25_nama_samaran.md
 ```
 
 ## Target dan Struktur Novel
@@ -106,7 +107,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–24, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + awal Bagian IV "Garis Kemit"):
+Draf yang sudah ditulis (Bab 1–25, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + awal Bagian IV "Garis Kemit"):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -134,8 +135,9 @@ Draf yang sudah ditulis (Bab 1–24, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 22 | Agresi Pertama | 21 Juli 1947 | Sutadi | ±5.400 |
 | 23 | Kali Kemit | Agustus–November 1947 | Sutadi | ±5.400 |
 | 24 | Karcis Kereta | Januari–Februari 1948 | Sutadi | ±5.300 |
+| 25 | Nama Samaran | Februari 1948 | Sutadi | ±5.000 |
 
-Total draf saat ini: ±135.500 kata (sekitar 62% dari target 220.000). Bab 25–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±140.500 kata (sekitar 64% dari target 220.000). Bab 26–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -156,6 +158,12 @@ Total draf saat ini: ±135.500 kata (sekitar 62% dari target 220.000). Bab 25–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.13.0] — 2026-12-31 — Bab 25: Nama Samaran
+
+- Draf: `draft/bab_25_nama_samaran.md` (Sutadi, ±5.000 kata) ditambahkan. Februari 1948: Sutadi menyimpulkan dari halaman "Pesanan D." dalam buku Tan, kertas "Tjandra" di saku Wardi, dan kesaksian Sariman tentang peti panjang berisi besi yang diangkut ke tepi sungai pada November bahwa Lurah Darsono memakai nama Tjandra dan jalan Tan untuk urusan gelap; Lurah Darsono membela diri dan menunjukkan Surat Keterangan Wanadadi September 1947 yang menyebut dirinya "dipercaya untuk menjaga desa Joho"; Sutadi memergoki Ruslan, anak lurah, membawa senapan kayu berbekas oli di sisi timur garis; Wulan membuka klinik kecil di sisi timur, menolak membedakan pasien republik atau Belanda, dan memperkenalkan Darwis, adik asuh yang dirawatnya sejak letusan Sileri; Tan Bing Liang menyiapkan karcis untuk Darwis sebagai kurir baru; pada akhir bab Sutadi melihat Darsono bercakap dengan perwira Belanda dari tanjakan di dekat pendopo Nyai Rukmi, lalu mobil perwira itu menyeberangi jembatan tanpa diperiksa.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 25.
+- Ringkasan: 25 dari 40 bab selesai; total draf ±140.500 kata.
 
 ### [1.12.0] — 2026-12-31 — Bab 24: Karcis Kereta
 
