@@ -32,7 +32,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_19_harga_salah_tuduh.md
     ├── bab_20_bom_tarik.md
     ├── bab_21_laskar_dan_republik.md
-    └── bab_22_agresi_pertama.md
+    ├── bab_22_agresi_pertama.md
+    └── bab_23_kali_kemit.md
 ```
 
 ## Target dan Struktur Novel
@@ -104,7 +105,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–22, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap):
+Draf yang sudah ditulis (Bab 1–23, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + awal Bagian IV "Garis Kemit"):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -130,8 +131,9 @@ Draf yang sudah ditulis (Bab 1–22, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 20 | Bom Tarik (kilas balik) | Oktober 1947 (bingkai November 1947) | Sutadi, Bu Sanpardi | ±5.400 |
 | 21 | Laskar dan Republik | Mei–Juni 1947 | Sutadi | ±5.900 |
 | 22 | Agresi Pertama | 21 Juli 1947 | Sutadi | ±5.400 |
+| 23 | Kali Kemit | Agustus–November 1947 | Sutadi | ±5.400 |
 
-Total draf saat ini: ±124.800 kata (sekitar 57% dari target 220.000). Bab 23–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±130.200 kata (sekitar 59% dari target 220.000). Bab 24–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -152,6 +154,12 @@ Total draf saat ini: ±124.800 kata (sekitar 57% dari target 220.000). Bab 23–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.11.0] — 2026-12-31 — Bab 23: Kali Kemit
+
+- Draf: `draft/bab_23_kali_kemit.md` (Sutadi, ±5.400 kata) ditambahkan. Agustus–November 1947: garis status quo Belanda memotong jalan raya Banjarnegara–Purwokerto di Joho, Joho dan Banjarnegara tetap Republik, seberang Sungai Serayu dikuasai Belanda; Sutadi tinggal di pos polisi Joho sebagai penghubung polisi–TNI, mencatat lalu lintas penyeberangan, dan mengirim peta jalan kecil kepada Letnan Sukoco; pasar gelap Joho memakai uang merah, uang putih, dan uang Jepang; Lurah Darsono menyeberang jembatan tanpa surat dan kembali dengan map, Sariman menyeberang dengan karung kecil; Sutadi bertemu lagi Tan Bing Liang, yang menyelundupkan barang dan orang lewat tiga perahu sempit di Sungai Serayu dengan isyarat dua tepukan; Sutadi mengamati pos Belanda di seberang (Wanadadi); pada akhir November kurir Wardi hilang dan tasnya ditemukan kosong di tepi Serayu.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 23.
+- Ringkasan: 23 dari 40 bab selesai; total draf ±130.200 kata. Bagian IV "Garis Kemit" dimulai.
 
 ### [1.10.0] — 2026-12-31 — Bab 22: Agresi Pertama
 
