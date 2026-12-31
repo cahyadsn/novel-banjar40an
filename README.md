@@ -31,7 +31,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_18_surat_kaleng.md
     ├── bab_19_harga_salah_tuduh.md
     ├── bab_20_bom_tarik.md
-    └── bab_21_laskar_dan_republik.md
+    ├── bab_21_laskar_dan_republik.md
+    └── bab_22_agresi_pertama.md
 ```
 
 ## Target dan Struktur Novel
@@ -103,7 +104,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–21, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + awal Bagian III "Api Revolusi"):
+Draf yang sudah ditulis (Bab 1–22, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -128,8 +129,9 @@ Draf yang sudah ditulis (Bab 1–21, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 19 | Harga Salah Tuduh | Oktober–November 1946 | Sutadi | ±5.900 |
 | 20 | Bom Tarik (kilas balik) | Oktober 1947 (bingkai November 1947) | Sutadi, Bu Sanpardi | ±5.400 |
 | 21 | Laskar dan Republik | Mei–Juni 1947 | Sutadi | ±5.900 |
+| 22 | Agresi Pertama | 21 Juli 1947 | Sutadi | ±5.400 |
 
-Total draf saat ini: ±119.400 kata (sekitar 54% dari target 220.000). Bab 22–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±124.800 kata (sekitar 57% dari target 220.000). Bab 23–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -150,6 +152,12 @@ Total draf saat ini: ±119.400 kata (sekitar 54% dari target 220.000). Bab 22–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.10.0] — 2026-12-31 — Bab 22: Agresi Pertama
+
+- Draf: `draft/bab_22_agresi_pertama.md` (Sutadi, ±5.400 kata) ditambahkan. 21 Juli 1947: Agresi Militer Belanda I dimulai dan Banyumas jatuh; telepon dari Purwokerto memutus kabar, wedana polisi memecah kantor (arsip ke Bawang, Sutadi ke pos Joho); Sutadi mengungsikan ibunya ke pesantren Kiai Zainal sambil membawa lembar robek dan berkas-berkasnya; Wulan turun dari Dieng membawa tas Hirose; pengungsi menyeberangi jembatan Serayu di Joho dan Letnan Sukoco menahan laju Belanda sampai magrib; Lurah Darsono tidak ikut mengungsi, menyeberang jembatan, dan berbicara dengan perwira Belanda di seberang; bendera Belanda berkibar di kantor kecamatan seberang, dan Sutadi berjanji: "Aku akan kembali dengan bukti yang utuh."
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 22.
+- Ringkasan: 22 dari 40 bab selesai; total draf ±124.800 kata. Bagian III "Api Revolusi" lengkap.
 
 ### [1.9.0] — 2026-12-31 — Bab 21: Laskar dan Republik
 
