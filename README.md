@@ -36,7 +36,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_23_kali_kemit.md
     ├── bab_24_karcis_kereta.md
     ├── bab_25_nama_samaran.md
-    └── bab_26_hijrah.md
+    ├── bab_26_hijrah.md
+    └── bab_27_jembatan_tua.md
 ```
 
 ## Target dan Struktur Novel
@@ -108,7 +109,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–26, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + awal Bagian IV "Garis Kemit"):
+Draf yang sudah ditulis (Bab 1–27, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" berjalan):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -138,8 +139,9 @@ Draf yang sudah ditulis (Bab 1–26, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 24 | Karcis Kereta | Januari–Februari 1948 | Sutadi | ±5.300 |
 | 25 | Nama Samaran | Februari 1948 | Sutadi | ±5.000 |
 | 26 | Hijrah | Februari–Maret 1948 | Sutadi, lalu Wulan | ±5.600 |
+| 27 | Jembatan Tua | Maret–Juni 1948 | Sutadi | ±6.000 |
 
-Total draf saat ini: ±146.200 kata (sekitar 66% dari target 220.000). Bab 27–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±152.100 kata (sekitar 69% dari target 220.000). Bab 28–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -160,6 +162,12 @@ Total draf saat ini: ±146.200 kata (sekitar 66% dari target 220.000). Bab 27–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.15.0] — 2027-01-01 — Bab 27: Jembatan Tua
+
+- Draf: `draft/bab_27_jembatan_tua.md` (Sutadi, ±6.000 kata) ditambahkan. Maret–Juni 1948: Sutadi dan Tan Bing Liang menyusun rute lewat jembatan tua di hulu jembatan jalan raya Joho, dengan dua perahu disiapkan di hulu; percobaan pertama membawa salinan peta jalur romusha; patroli Belanda yang dipandu Mandoer Sastro berseragam Belanda datang ke jembatan tua; Sutadi bersembunyi di bawah jembatan, nyaris tenggelam di pusaran kaki batu, dan salinan peta jatuh ke tangan Belanda; Ruslan ditangkap di ujung timur jembatan lalu lolos dari pos Belanda dan melihat stempel bunga seroja di meja perwira; Wulan merawat Sutadi dan menemukan cap kecil bunga seroja di kertas asli Surat Hirose; jembatan tua kini dijaga Belanda, perahu dipindahkan ke hulu, dan pengiriman Surat Hirose ditunda.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 27.
+- Ringkasan: 27 dari 40 bab selesai; total draf ±152.100 kata.
 
 ### [1.14.0] — 2026-12-31 — Bab 26: Hijrah
 
