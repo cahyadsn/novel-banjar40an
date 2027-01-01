@@ -38,7 +38,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_25_nama_samaran.md
     ├── bab_26_hijrah.md
     ├── bab_27_jembatan_tua.md
-    └── bab_28_tembakan_di_kali_kemit.md
+    ├── bab_28_tembakan_di_kali_kemit.md
+    └── bab_29_madiun.md
 ```
 
 ## Target dan Struktur Novel
@@ -110,7 +111,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–28, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" berjalan):
+Draf yang sudah ditulis (Bab 1–29, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" berjalan):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -142,8 +143,9 @@ Draf yang sudah ditulis (Bab 1–28, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 26 | Hijrah | Februari–Maret 1948 | Sutadi, lalu Wulan | ±5.600 |
 | 27 | Jembatan Tua | Maret–Juni 1948 | Sutadi | ±6.000 |
 | 28 | Tembakan di Kali Kemit | 5–6 Juli 1948 | Wulan, lalu Sutadi | ±5.500 |
+| 29 | Madiun | September–Oktober 1948 | Sutadi | ±5.400 |
 
-Total draf saat ini: ±157.600 kata (sekitar 72% dari target 220.000). Bab 29–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±163.000 kata (sekitar 74% dari target 220.000). Bab 30–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -164,6 +166,12 @@ Total draf saat ini: ±157.600 kata (sekitar 72% dari target 220.000). Bab 29–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.17.0] — 2027-01-01 — Bab 29: Madiun
+
+- Draf: `draft/bab_29_madiun.md` (Sutadi, ±5.400 kata) ditambahkan. September–Oktober 1948: 18 September 1948 radio memberitakan pemberontakan PKI di Madiun dan pasukan Siliwangi ikut diperintahkan menumpas; Sukoco dan pasukannya ditarik sementara ke barat sehingga pos-pos di garis melemah dan Letnan Hidayat berangkat dengan pasukannya; Sutadi menelusuri pita lengan berhuruf K ke markas Laskar Karangkobar, tempat Sudir menunjukkan cap huruf K dan buku anggota yang mencatat Ruslan masuk Maret 1948 serta datang basah dan tanpa pita pada pagi 6 Juli; di pendopo Nyai Rukmi Sutadi bertemu Lurah Darsono dan mendengar pesan agar berhati-hati; Sutadi menggeledah kamar Ruslan di rumah lurah — Ruslan lari lewat jendela belakang ke sawah dan ke arah sungai; di bawah tikar ditemukan senapan laras pendek berbekas oli, dan di saku baju ditemukan karcis SOKANANDI bertanggal 7 7 48 yang sama dengan karcis di sepatu Darwis; Lurah Darsono menyangkal keterlibatan anaknya, menyebut Ruslan lari ke hutan karena takut kepada polisi, menuduh Sutadi "membuat desa bermusuhan", dan akan menulis surat kepada kabupaten; seorang pemuda beriket terlihat menyeberang perahu ke tebing barat Sungai Serayu; malam itu sirene berbunyi di arah Karangkobar dan Belanda menyerang.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 29.
+- Ringkasan: 29 dari 40 bab selesai; total draf ±163.000 kata.
 
 ### [1.16.0] — 2027-01-01 — Bab 28: Tembakan di Kali Kemit
 
