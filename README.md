@@ -39,7 +39,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_26_hijrah.md
     ├── bab_27_jembatan_tua.md
     ├── bab_28_tembakan_di_kali_kemit.md
-    └── bab_29_madiun.md
+    ├── bab_29_madiun.md
+    └── bab_30_serangan_dari_udara.md
 ```
 
 ## Target dan Struktur Novel
@@ -111,7 +112,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–29, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" berjalan):
+Draf yang sudah ditulis (Bab 1–30, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" berjalan):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -144,8 +145,9 @@ Draf yang sudah ditulis (Bab 1–29, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 27 | Jembatan Tua | Maret–Juni 1948 | Sutadi | ±6.000 |
 | 28 | Tembakan di Kali Kemit | 5–6 Juli 1948 | Wulan, lalu Sutadi | ±5.500 |
 | 29 | Madiun | September–Oktober 1948 | Sutadi | ±5.400 |
+| 30 | Serangan dari Udara | 19 Desember 1948 | Wulan, lalu Sutadi | ±5.400 |
 
-Total draf saat ini: ±163.000 kata (sekitar 74% dari target 220.000). Bab 30–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±168.000 kata (sekitar 77% dari target 220.000). Bab 31–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -166,6 +168,12 @@ Total draf saat ini: ±163.000 kata (sekitar 74% dari target 220.000). Bab 30–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.18.0] — 2027-01-01 — Bab 30: Serangan dari Udara
+
+- Draf: `draft/bab_30_serangan_dari_udara.md` (Wulan, lalu Sutadi, ±5.400 kata) ditambahkan. 19 Desember 1948: malam sebelumnya bunyi panjang dari arah Karangkobar membuat Wulan berjaga di klinik Joho; pagi-pagi dua pesawat terbang menembaki Karangkobar, Batur, dan Mantrianom; Wulan menaruh seikat bunga pangkas di makam Darwis, lalu memindahkan Surat Hirose asli dari bawah papan lantai kamar obat ke dasar tas kainnya (salinan kedua tetap di bawah lantai); Sukoco kembali empat hari sebelumnya bersama batalyon di bawah Letnan Lukas Kustarya (Siliwangi Brigade XIII) dan membawa Wulan ke Mantrianom dengan sepeda; di Mantrianom Wulan dan Sukoco merawat korban di bawah hujan abu dan asap, berlindung di kolong balai saat pesawat menembak lagi, dan mendirikan klinik darurat di lumbung dengan sembilan orang dirawat; Sutadi sejak subuh mengungsikan warga Joho, dukuh Kincir, dan Bawang ke lereng, melihat garis pertahanan di tanjakan utara Karangkobar, lalu melihat Kiai Zainal memindahkan salinan buku besar tanah dari bawah lantai pondok belakang ke tempat yang hanya kiai tahu — "Kalau kau ikut, kau ikut tahu"; dalam perjalanan pulang, dari balik rumpun bambu Sutadi melihat Nyai Rukmi keluar dari pendopo dan masuk ke mobil hijau tua perwira Belanda yang lalu menyeberangi jembatan ke arah kota; malamnya kurir dari kota membawa pesan radio bahwa pertahanan Banjarnegara akan jatuh malam itu.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 30.
+- Ringkasan: 30 dari 40 bab selesai; total draf ±168.000 kata.
 
 ### [1.17.0] — 2027-01-01 — Bab 29: Madiun
 
