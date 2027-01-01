@@ -40,7 +40,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_27_jembatan_tua.md
     ├── bab_28_tembakan_di_kali_kemit.md
     ├── bab_29_madiun.md
-    └── bab_30_serangan_dari_udara.md
+    ├── bab_30_serangan_dari_udara.md
+    └── bab_31_jatuh_ke_tangan_belanda.md
 ```
 
 ## Target dan Struktur Novel
@@ -112,7 +113,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–30, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" berjalan):
+Draf yang sudah ditulis (Bab 1–31, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" lengkap):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -146,8 +147,9 @@ Draf yang sudah ditulis (Bab 1–30, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 28 | Tembakan di Kali Kemit | 5–6 Juli 1948 | Wulan, lalu Sutadi | ±5.500 |
 | 29 | Madiun | September–Oktober 1948 | Sutadi | ±5.400 |
 | 30 | Serangan dari Udara | 19 Desember 1948 | Wulan, lalu Sutadi | ±5.400 |
+| 31 | Jatuh ke Tangan Belanda | 20–21 Desember 1948 | Sutadi, lalu Wulan | ±6.500 |
 
-Total draf saat ini: ±168.000 kata (sekitar 77% dari target 220.000). Bab 31–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±175.000 kata (sekitar 80% dari target 220.000). Bab 32–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -168,6 +170,12 @@ Total draf saat ini: ±168.000 kata (sekitar 77% dari target 220.000). Bab 31–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.19.0] — 2027-01-01 — Bab 31: Jatuh ke Tangan Belanda
+
+- Draf: `draft/bab_31_jatuh_ke_tangan_belanda.md` (Sutadi, lalu Wulan, ±6.500 kata) ditambahkan. 20–21 Desember 1948: pagi 20 Desember kota masih berdiri dan palang di ujung jembatan Joho ditutup; Wulan sudah menyeberang sebelum subuh lewat perahu Pak Kasan untuk memberi obat kepada bidan Mbok Sayem di Wanadadi, tempat ia menolong seorang perempuan melahirkan, lalu terjebak di sisi barat Sungai Serayu karena semua perahu dan jembatan ditutup; Sutadi melihat catatan Wulan di klinik, berbicara dengan Pak Kasan, lalu menitipkan pesan agar Wulan tidak ikut ke kota; menjelang magrib Sukoco datang dengan perintah Letnan Lukas Kustarya: pos Joho ditutup dan batalyon di bawah Letnan Lukas Kustarya mundur ke lereng utara, sementara Brigade VII di bawah Letkol Bahrun memilih berkeliling di kantong Banjarnegara–Pekalongan; malam 20–21 Desember Sutadi dan Sukoco membawa warga ke utara lewat jalan desa di utara kota (Bawang); pagi 21 Desember Banjarnegara jatuh dan Belanda bergerak ke Wonosobo; dari balik rumput di saluran kering, Sutadi melihat Van der Meer kembali bersama tentara Belanda dan menduduki kembali kantor perkebunan di kota yang kini menjadi markas, lalu melihat Nyai Rukmi keluar dari markas membawa map biru dan masuk ke mobil hijau tua; di Wanadadi, Wulan melihat Lurah Darsono keluar dari kantor kecamatan tanpa diperiksa, ditawari bekerja di balai pengobatan desa Wanadadi dengan surat tinggal oleh perwira di tanjakan, dan mulai bekerja di situ.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 31 (Bagian IV "Garis Kemit" lengkap).
+- Ringkasan: 31 dari 40 bab selesai; total draf ±175.000 kata.
 
 ### [1.18.0] — 2027-01-01 — Bab 30: Serangan dari Udara
 
