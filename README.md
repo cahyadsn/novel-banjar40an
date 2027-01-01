@@ -41,7 +41,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_28_tembakan_di_kali_kemit.md
     ├── bab_29_madiun.md
     ├── bab_30_serangan_dari_udara.md
-    └── bab_31_jatuh_ke_tangan_belanda.md
+    ├── bab_31_jatuh_ke_tangan_belanda.md
+    └── bab_32_menyeberang_ke_slamet.md
 ```
 
 ## Target dan Struktur Novel
@@ -113,7 +114,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–31, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" lengkap):
+Draf yang sudah ditulis (Bab 1–32, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" lengkap + awal Bagian V "Sisi Timur Fajar"):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -148,8 +149,9 @@ Draf yang sudah ditulis (Bab 1–31, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 29 | Madiun | September–Oktober 1948 | Sutadi | ±5.400 |
 | 30 | Serangan dari Udara | 19 Desember 1948 | Wulan, lalu Sutadi | ±5.400 |
 | 31 | Jatuh ke Tangan Belanda | 20–21 Desember 1948 | Sutadi, lalu Wulan | ±6.500 |
+| 32 | Menyeberang ke Slamet | Januari–Februari 1949 | Sutadi | ±4.600 |
 
-Total draf saat ini: ±175.000 kata (sekitar 80% dari target 220.000). Bab 32–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±180.000 kata (sekitar 82% dari target 220.000). Bab 33–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -170,6 +172,12 @@ Total draf saat ini: ±175.000 kata (sekitar 80% dari target 220.000). Bab 32–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.20.0] — 2027-01-01 — Bab 32: Menyeberang ke Slamet
+
+- Draf: `draft/bab_32_menyeberang_ke_slamet.md` (Sutadi, ±4.600 kata, bab napas) ditambahkan. Januari–Februari 1949: di kantong gerilya utara Banjarnegara sesudah 21 Desember, Sutadi, Sukoco, dan sisa pasukan hidup di bawah hujan dan kelaparan, dengan perintah yang dibawa lewat hafalan; pesan Letnan Lukas Kustarya memerintahkan mereka bergerak ke lereng utara Gunung Slamet, ke utara Guci, untuk menyambut pasukan Siliwangi yang kembali ke barat; mereka menyeberangi hulu Sungai Serayu yang di Joho memisahkan Sutadi dan Wulan, lalu menduduki pos gerilya di bahu Gunung Slamet; pada 18 Januari mereka bertemu barisan Long March — Batalyon Tengkorak di bawah Mayor Nasuhi, rute Wonosobo–Guci–Banjarnegara–lereng utara Slamet–Bumiayu–Purwokerto — dan Ujang ikut pulang bersama barisan itu; kurir KDM membawa surat perintah No. 19/I/49/Wk tertanggal 1 Februari 1949, dan pada 2 Februari 1949 Pasukan Gabungan Gembong Singoyudho dibentuk: Sukoco memimpin satu kompi, Sutadi memimpin regu pengintai, dan Sukoco tampak gelisah serta menyimpan beban yang belum diceritakannya; pada 6 Februari pasukan menghadang konvoi Belanda di tikungan bawah lereng, merampas beras, kina, dan senapan, seorang pemuda laskar bernama Sabir tewas, dan Kasdi luka; sore itu Acil, anak Wanadadi yang diantar Pak Kasan menyeberang ke Joho lewat Toko Tan, membawa surat Wulan — "Sehat. Di balai Wanadadi. Jangan menyeberang. Aku menunggu." — lalu Sutadi mengirim balasan dan setengah kotak kina lewat Acil; malam itu seorang informan memberi tahu Belanda posisi mereka.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 32 (awal Bagian V "Sisi Timur Fajar").
+- Ringkasan: 32 dari 40 bab selesai; total draf ±180.000 kata.
 
 ### [1.19.0] — 2027-01-01 — Bab 31: Jatuh ke Tangan Belanda
 
