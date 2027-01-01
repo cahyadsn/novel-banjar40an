@@ -37,7 +37,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_24_karcis_kereta.md
     ├── bab_25_nama_samaran.md
     ├── bab_26_hijrah.md
-    └── bab_27_jembatan_tua.md
+    ├── bab_27_jembatan_tua.md
+    └── bab_28_tembakan_di_kali_kemit.md
 ```
 
 ## Target dan Struktur Novel
@@ -109,7 +110,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–27, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" berjalan):
+Draf yang sudah ditulis (Bab 1–28, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" berjalan):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -140,8 +141,9 @@ Draf yang sudah ditulis (Bab 1–27, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 25 | Nama Samaran | Februari 1948 | Sutadi | ±5.000 |
 | 26 | Hijrah | Februari–Maret 1948 | Sutadi, lalu Wulan | ±5.600 |
 | 27 | Jembatan Tua | Maret–Juni 1948 | Sutadi | ±6.000 |
+| 28 | Tembakan di Kali Kemit | 5–6 Juli 1948 | Wulan, lalu Sutadi | ±5.500 |
 
-Total draf saat ini: ±152.100 kata (sekitar 69% dari target 220.000). Bab 28–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±157.600 kata (sekitar 72% dari target 220.000). Bab 29–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -162,6 +164,12 @@ Total draf saat ini: ±152.100 kata (sekitar 69% dari target 220.000). Bab 28–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.16.0] — 2027-01-01 — Bab 28: Tembakan di Kali Kemit
+
+- Draf: `draft/bab_28_tembakan_di_kali_kemit.md` (Wulan, lalu Sutadi, ±5.500 kata) ditambahkan. 5–6 Juli 1948, malam tanpa bulan: Wulan menyiapkan Darwis dengan salinan Surat Hirose dalam tas kain dan menyimpan salinan kedua di bawah papan lantai kamar obat; Sutadi mengawasi dari tebing timur Sungai Serayu tanpa membawa pistol; Darwis menyeberang dengan perahu Pak Kasan setelah menunjukkan karcis SOKANANDI; dua tembakan dari semak sisi timur menjatuhkan Darwis ke air; Sutadi menyeberang dan mengangkat tubuhnya, tas kain kosong dengan tali terpotong rapi, karcis di saku dalam masih utuh; di tanah dekat tebing ada pita lengan laskar bergaris merah berhuruf K, cabik kain merah, dua selongsong peluru, dan jejak sandal ke selatan; Wulan menangisi adik asuhnya dan menyalahkan Sutadi karena mengizinkan Darwis pergi; surat terakhir Darwis di bawah tikarnya menyebut seorang bertopi tinggi yang mengaku disuruh Tjandra; di dalam sepatu Darwis terselip karcis SDS kedua bertanggal 7 Juli 1948, keesokan hari.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 28.
+- Ringkasan: 28 dari 40 bab selesai; total draf ±157.600 kata.
 
 ### [1.15.0] — 2027-01-01 — Bab 27: Jembatan Tua
 
