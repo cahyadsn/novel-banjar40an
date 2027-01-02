@@ -45,7 +45,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_32_menyeberang_ke_slamet.md
     ├── bab_33_pengkhianatan_kecil.md
     ├── bab_34_ditii_datang.md
-    └── bab_35_nama_tjandra.md
+    ├── bab_35_nama_tjandra.md
+    └── bab_36_kesaksian_mbok_rati.md
 ```
 
 ## Target dan Struktur Novel
@@ -117,7 +118,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–35, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" lengkap + awal Bagian V "Sisi Timur Fajar"):
+Draf yang sudah ditulis (Bab 1–36, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" lengkap + awal Bagian V "Sisi Timur Fajar"):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -156,8 +157,9 @@ Draf yang sudah ditulis (Bab 1–35, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 33 | Pengkhianatan Kecil | Februari–Maret 1949 | Sutadi, lalu Sukoco | ±4.600 |
 | 34 | DI/TII Datang | Mei–Juni 1949 | Sutadi | ±5.800 |
 | 35 | Nama Tjandra | Juni 1949 | Sutadi | ±5.800 |
+| 36 | Kesaksian Mbok Rati | Juni–Desember 1949 | Sutadi, lalu Bu Sanpardi | ±5.800 |
 
-Total draf saat ini: ±195.700 kata (sekitar 89% dari target 220.000). Bab 36–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±201.400 kata (sekitar 92% dari target 220.000). Bab 37–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -178,6 +180,12 @@ Total draf saat ini: ±195.700 kata (sekitar 89% dari target 220.000). Bab 36–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.24.0] — 2027-01-02 — Bab 36: Kesaksian Mbok Rati
+
+- Draf: `draft/bab_36_kesaksian_mbok_rati.md` (Sutadi, lalu Bu Sanpardi, ±5.800 kata) ditambahkan. Juni–Desember 1949: Acil membawa surat Wulan ke markas; sebelum subuh 22 Juni 1949 Sutadi mengambil salinan kedua Surat Hirose di bawah papan lantai kamar obat klinik Joho, menyeberang garis lewat perahu Pak Kasan (dua tepukan dari balik akar bambu) ke Wanadadi, lalu bersama Wulan berjalan ke Kalimendong, Danaraja; di dapur Sanpardi ia mengembalikan karcis SOKANANDI 1941 ke laci Bu Sanpardi (Mbok Rati), yang bersaksi bahwa 21 Desember 1948 di markas Belanda bekas kantor perkebunan ia melihat Nyai Rukmi membuka map biru berisi peta penyeberangan Joho di hadapan perwira berkumis pendek; peta itu ditukar janji Joho tidak dibakar dan dua belas sandera dilepas, dan sore itu Mbok Rati menghitung dua belas lelaki keluar, Sanpardi yang kesebelas; Wulan memeriksa lalu menyerahkan kembali salinan Surat Hirose kepada Sutadi, sementara surat asli tetap di dasar tas kainnya; Sutadi pulang ke sisi timur sebelum magrib dan mengirim salinan Surat Hirose, salinan lembar buku dagang Tan Bing Liang, dan salinan surat kaleng ke markas lewat Khotib; Oktober 1949 Mbok Rati melihat Nyai Rukmi menulis empat belas baris di buku besar di pendopo Purwanegara dan berkata "Tanah tidak boleh jatuh ke tangan mereka"; 27 Desember 1949 penyerahan kedaulatan dan Republik Indonesia Serikat berdiri; Wulan kembali ke klinik Joho; Sutadi meminjam sepeda desa dan menaikinya ke pendopo Nyai Rukmi.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 36.
+- Ringkasan: 36 dari 40 bab selesai; total draf ±201.400 kata.
 
 ### [1.23.0] — 2027-01-02 — Bab 35: Nama Tjandra
 
