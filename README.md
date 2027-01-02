@@ -43,7 +43,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_30_serangan_dari_udara.md
     ├── bab_31_jatuh_ke_tangan_belanda.md
     ├── bab_32_menyeberang_ke_slamet.md
-    └── bab_33_pengkhianatan_kecil.md
+    ├── bab_33_pengkhianatan_kecil.md
+    └── bab_34_ditii_datang.md
 ```
 
 ## Target dan Struktur Novel
@@ -115,7 +116,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–33, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" lengkap + awal Bagian V "Sisi Timur Fajar"):
+Draf yang sudah ditulis (Bab 1–34, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" lengkap + awal Bagian V "Sisi Timur Fajar"):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -152,8 +153,9 @@ Draf yang sudah ditulis (Bab 1–33, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 31 | Jatuh ke Tangan Belanda | 20–21 Desember 1948 | Sutadi, lalu Wulan | ±6.500 |
 | 32 | Menyeberang ke Slamet | Januari–Februari 1949 | Sutadi | ±4.600 |
 | 33 | Pengkhianatan Kecil | Februari–Maret 1949 | Sutadi, lalu Sukoco | ±4.600 |
+| 34 | DI/TII Datang | Mei–Juni 1949 | Sutadi | ±5.800 |
 
-Total draf saat ini: ±184.000 kata (sekitar 84% dari target 220.000). Bab 34–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±189.900 kata (sekitar 86% dari target 220.000). Bab 35–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -174,6 +176,12 @@ Total draf saat ini: ±184.000 kata (sekitar 84% dari target 220.000). Bab 34–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.22.0] — 2027-01-02 — Bab 34: DI/TII Datang
+
+- Draf: `draft/bab_34_ditii_datang.md` (Sutadi, ±5.800 kata) ditambahkan. Mei–Juni 1949: pada awal Mei kurir KDM membawa kabar Perjanjian Roem–Royen 7 Mei 1949 dan perintah menjaga garis; lelaki dukuh dari Bawang membawa kabar bahwa utusan Amir Fatah sudah datang ke Sembung dan Mantrianom dengan iket kepala putih; Sutadi turun ke Bawang tanpa senapan, melewati anak penjaga berumur lima belas tahun, lalu diterima Kiai Zainal di pesantren; di balai Sembung pada 17 Mei 1949 utusan itu — Ustaz Ma'mun, Harun, dan seorang ketiga yang ternyata Ruslan — meminta zakat panen, beras, dan pemuda; Kiai Zainal berdebat di depan warga dan santri: zakat milik delapan golongan, yang pertama fakir dan miskin, sehingga pungutan untuk laskar sama dengan pajak, dan ia menolak tawaran berdiri di barisan depan; pada malam itu Ruslan, yang muncul di antara utusan dan tidak menembak Sutadi, berbicara dengan kiai tentang anak Lurah Darsono; pada 18 Mei Jumari, anak Pak Sarno, 17 tahun, pergi tanpa sepatu bersama utusan; Sutadi mendatangi rumah Pak Sarno dan Mbok Sarno; pada 20 Mei Pak Somo membacakan keputusan warga, Harun mendorong Salim, Kiai Zainal dibawa berjalan sendiri ke rumah kosong, warga duduk memenuhi lorong, Sutadi bicara dengan Ma'mun, dan Kiai Zainal dilepaskan; sebelum magrib Ruslan berhenti di tengah lorong dan meminta Sutadi bertanya, lalu mengucapkan pesan terakhirnya.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 34.
+- Ringkasan: 34 dari 40 bab selesai; total draf ±189.900 kata.
 
 ### [1.21.0] — 2027-01-02 — Bab 33: Pengkhianatan Kecil
 
