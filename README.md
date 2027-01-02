@@ -44,7 +44,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_31_jatuh_ke_tangan_belanda.md
     ├── bab_32_menyeberang_ke_slamet.md
     ├── bab_33_pengkhianatan_kecil.md
-    └── bab_34_ditii_datang.md
+    ├── bab_34_ditii_datang.md
+    └── bab_35_nama_tjandra.md
 ```
 
 ## Target dan Struktur Novel
@@ -116,7 +117,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–34, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" lengkap + awal Bagian V "Sisi Timur Fajar"):
+Draf yang sudah ditulis (Bab 1–35, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" lengkap + awal Bagian V "Sisi Timur Fajar"):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -154,8 +155,9 @@ Draf yang sudah ditulis (Bab 1–34, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 32 | Menyeberang ke Slamet | Januari–Februari 1949 | Sutadi | ±4.600 |
 | 33 | Pengkhianatan Kecil | Februari–Maret 1949 | Sutadi, lalu Sukoco | ±4.600 |
 | 34 | DI/TII Datang | Mei–Juni 1949 | Sutadi | ±5.800 |
+| 35 | Nama Tjandra | Juni 1949 | Sutadi | ±5.800 |
 
-Total draf saat ini: ±189.900 kata (sekitar 86% dari target 220.000). Bab 35–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±195.700 kata (sekitar 89% dari target 220.000). Bab 36–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -176,6 +178,12 @@ Total draf saat ini: ±189.900 kata (sekitar 86% dari target 220.000). Bab 35–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.23.0] — 2027-01-02 — Bab 35: Nama Tjandra
+
+- Draf: `draft/bab_35_nama_tjandra.md` (Sutadi, ±5.800 kata) ditambahkan. Juni 1949: di markas Gembong Singoyudho Khotib membawa surat Kiai Zainal bahwa Ruslan sudah di pondok; di warung Mbok Sayem di Joho, Sutadi mendengar bahwa "Tjandra" adalah nama anak kedua Lurah Darsono, adik Ruslan, yang mati demam tahun 1937 pada umur lima; Pak Rejo, yang sejak Maret menjabat lurah Joho, membenarkan tulisan "Tjandra" di buku kirim kantor pos adalah tulisan lurah; Tan Bing Liang menerangkan "Tjandra — bukan pembeli. Pesanan D." dan bahwa lurah menyalin halaman 34 bukunya untuk berjualan di bawah namanya; di pondok Ruslan mengaku menembak Darwis atas perintah ayahnya pada malam 5–6 Juli 1948, tanpa membuka tas Darwis; pada 15 Juni 1949 Ruslan bicara di balai desa di depan warga dan Kiai Zainal; warga menangkap Darsono saat ia mencoba membakar surat-suratnya di tungku; di rumahnya ditemukan senapan laras pendek kedua di lumbung dan surat Belanda 20 November 1948 yang menyebut "menurut permintaan N.R."; Darsono tidak mau bicara, lalu berkata agar Sutadi bertanya kepada nyai di pendopo.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 35.
+- Ringkasan: 35 dari 40 bab selesai; total draf ±195.700 kata.
 
 ### [1.22.0] — 2027-01-02 — Bab 34: DI/TII Datang
 
