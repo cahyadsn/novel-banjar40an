@@ -42,7 +42,8 @@ Repositori ini memuat **panduan kerja penulis** (bibel sejarah, tokoh, dunia, ou
     ├── bab_29_madiun.md
     ├── bab_30_serangan_dari_udara.md
     ├── bab_31_jatuh_ke_tangan_belanda.md
-    └── bab_32_menyeberang_ke_slamet.md
+    ├── bab_32_menyeberang_ke_slamet.md
+    └── bab_33_pengkhianatan_kecil.md
 ```
 
 ## Target dan Struktur Novel
@@ -114,7 +115,7 @@ Berkas panduan memuat aturan yang wajib diikuti:
 
 ## Status Draf
 
-Draf yang sudah ditulis (Bab 1–32, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" lengkap + awal Bagian V "Sisi Timur Fajar"):
+Draf yang sudah ditulis (Bab 1–33, Bagian I "Bayang Kolonial" lengkap + Bagian II "Matahari Terbit" lengkap + Bagian III "Api Revolusi" lengkap + Bagian IV "Garis Kemit" lengkap + awal Bagian V "Sisi Timur Fajar"):
 
 | Bab | Judul | Periode | POV | Kata |
 |---:|---|---|---|---:|
@@ -150,8 +151,9 @@ Draf yang sudah ditulis (Bab 1–32, Bagian I "Bayang Kolonial" lengkap + Bagian
 | 30 | Serangan dari Udara | 19 Desember 1948 | Wulan, lalu Sutadi | ±5.400 |
 | 31 | Jatuh ke Tangan Belanda | 20–21 Desember 1948 | Sutadi, lalu Wulan | ±6.500 |
 | 32 | Menyeberang ke Slamet | Januari–Februari 1949 | Sutadi | ±4.600 |
+| 33 | Pengkhianatan Kecil | Februari–Maret 1949 | Sutadi, lalu Sukoco | ±4.600 |
 
-Total draf saat ini: ±180.000 kata (sekitar 82% dari target 220.000). Bab 33–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
+Total draf saat ini: ±184.000 kata (sekitar 84% dari target 220.000). Bab 34–40 belum ditulis. Lihat outline lengkap di `panduan/002_outline_40_bab.md`.
 
 ## Cara Menggunakan Repositori
 
@@ -172,6 +174,12 @@ Total draf saat ini: ±180.000 kata (sekitar 82% dari target 220.000). Bab 33–
 - Sumber berbeda yang wajib disebut dengan hati-hati: masa jabatan Soemitro Kolopaking, tanggal dan korban Bom Tarik, jarak Banjarnegara–Dieng, korban Kawah Sileri 1944, jam Jepang, berat pikul, asal-usul carica.
 
 ## Change Log
+
+### [1.21.0] — 2027-01-02 — Bab 33: Pengkhianatan Kecil
+
+- Draf: `draft/bab_33_pengkhianatan_kecil.md` (Sutadi, lalu Sukoco, ±4.600 kata, bab napas) ditambahkan. Februari–Maret 1949: sebelum fajar 7 Februari tentara Belanda menyerang pos gerilya di bahu Gunung Slamet lewat sisi atas kebun tembakau; Sarmin, Wagiman, dan Turah tewas, pondok terbakar, dan Sukoco mencoret tiga nama dari daftar namanya; sisa pasukan pindah ke gubuk tembakau di kebun yang sudah ditinggalkan; dari tapak sandal bertumit kiri aus dan kesaksian Mbok Yem yang melihat lentera diangkat dua kali, ditutup, lalu diangkat lagi di tepi kebun, Sutadi menemukan Pak Cokro, petani tembakau yang memberi tanda itu karena anaknya, Eman, ditahan tentara Belanda di pos jalan bawah tanpa surat jalan; di gubuk tembakau Mbah Sarip dan laskar muda menuntut Cokro digantung, sementara Sutadi dan Sukoco memilih menyerahkan keputusan kepada dukuh; malam itu Sukoco mengaku kepada Sutadi bahwa sebagai Opsir Penghubung Heiho ia menandatangani surat pengiriman romusha tahun 1943–1944, menyamarkan beberapa nama dengan coretan kecil dan mengisi barisnya dengan nama orang yang sudah dikirim, orang tua pincang, atau orang yang sudah meninggal karena Jepang menghitung baris — Tukijan ia tulis tiga kali dan tidak pernah berangkat, sedangkan Suyitno tidak berani ia coret karena Kurosawa berdiri di belakangnya, dan ia menyimpan empat nama yang tidak bisa ditolong; Sutadi mencatat pengakuan itu di buku hitamnya; pagi 10 Februari dukuh memutuskan Cokro tidak dihukum tetapi dijauhi, menyerahkan setengah berasnya, dan berjanji memasok satu karung beras tiap minggu yang akan dibayar Sukoco; pada pertengahan Maret regu Belanda mengambil dua karung dari lumbung; pada akhir April kurir KDM membawa kabar dari Pengarasan.
+- Dokumentasi: `README.md` — Struktur Repositori, Status Draf, dan Change Log diperbarui untuk Bab 33.
+- Ringkasan: 33 dari 40 bab selesai; total draf ±184.000 kata.
 
 ### [1.20.0] — 2027-01-01 — Bab 32: Menyeberang ke Slamet
 
